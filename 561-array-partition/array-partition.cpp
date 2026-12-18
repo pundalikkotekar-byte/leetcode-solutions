@@ -2,13 +2,12 @@ class Solution {
 public:
     int arrayPairSum(vector<int>& nums) {
         sort(nums.begin(),nums.end());
-        int i=0,j=1;
+        int i=0;
         int sum=0;
-        while(j<nums.size())
+        while(i<nums.size())
         {
-            sum+=min(nums[i],nums[j]);
+            sum+=nums[i];
             i+=2;
-            j+=2;
         }
         return sum;
     }
